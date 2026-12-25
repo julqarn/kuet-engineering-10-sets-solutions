@@ -10,3 +10,5 @@ Plain static HTML/CSS, no build step. Deploy on Vercel as-is
 
 - `/` — set index
 - `/padma-kx4821/` … `/buriganga-kx3975/` — per-set solutions
+
+Live: https://kuet-engineering-10-sets-solutions.vercel.app (GitHub main → Vercel auto-deploy).
